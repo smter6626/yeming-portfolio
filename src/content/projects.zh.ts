@@ -22,7 +22,7 @@ export const projectsZh: Project[] = [
       { title: "排除评价中的混杂因素", body: "我排查随机嵌入评价中的标签对齐问题，使用固定标签重复分析，排除标签错位是聚类表现差的原因。" },
       {
         "title": "PeTeR 与可检查的实验材料",
-        "body": "我共同署名的 PeTeR 已发表于 UAI 2026 可处理概率建模研讨会，扩展稿目前在 AISTATS 2027 审稿中。我通过兼容的模型序列化连接代码库的训练与评价，并准备面向审稿人的运行入口，配套数据集和 CSV 输出。"
+        "body": "PeTeR 已发表于 UAI 2026 可处理概率建模研讨会，完整论文目前在 AISTATS 2027 审稿中。我通过兼容的模型序列化连接代码库的训练与评价，并准备面向审稿人的运行入口，配套数据集和 CSV 输出。"
       },
       {
         "title": "保留失败结果的超参数扫描",
@@ -73,7 +73,7 @@ export const projectsZh: Project[] = [
       }
     ],
     evidence: [
-      { ...research.evidence[0], title: "PeTeR 论文", description: "PeTeR: Post-Training Robustification of Probabilistic Circuits，作者为 Adrian Ciotinga、Yeming Dai 和 YooJung Choi。", scope: "UAI 2026 可处理概率建模研讨会；arXiv:2607.07671。" },
+      { ...research.evidence[0], title: "PeTeR 论文", description: "PeTeR: Post-Training Robustification of Probabilistic Circuits，作者为 Adrian Ciotinga、Yeming Dai 和 YooJung Choi。", scope: "研讨会论文：已发表于 UAI 2026 可处理概率建模研讨会。完整论文：AISTATS 2027 审稿中。arXiv:2607.07671。" },
     ],
     limitations: [],
     links: research.links.map((link) => ({ ...link, label: "阅读 PeTeR 论文" })),

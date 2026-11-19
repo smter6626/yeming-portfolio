@@ -21,7 +21,7 @@ export const projects: Project[] = [
       { title: "Rule out an evaluation confound", body: "I investigated label alignment in random-embedding evaluation, repeated the analysis with fixed labels, and ruled out label mismatch as the cause of poor clustering." },
       {
         "title": "PeTeR and reproducible experiment materials",
-        "body": "I co-authored PeTeR, published at the UAI 2026 Workshop on Tractable Probabilistic Modeling. The extended manuscript is under review at AISTATS 2027. I connected training and evaluation across codebases through compatible model serialization and prepared a reviewer-facing runner with packaged datasets and CSV outputs."
+        "body": "PeTeR was published at the UAI 2026 Workshop on Tractable Probabilistic Modeling. The full paper is under review at AISTATS 2027. I connected training and evaluation across codebases through compatible model serialization and prepared a reviewer-facing runner with packaged datasets and CSV outputs."
       },
       {
         "title": "A sweep that retains its failures",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
       }
     ],
     evidence: [
-      { title: "PeTeR paper", description: "PeTeR: Post-Training Robustification of Probabilistic Circuits, by Adrian Ciotinga, Yeming Dai, and YooJung Choi.", kind: "publication", scope: "UAI 2026 Workshop on Tractable Probabilistic Modeling; arXiv:2607.07671.", href: "https://arxiv.org/abs/2607.07671" },
+      { title: "PeTeR paper", description: "PeTeR: Post-Training Robustification of Probabilistic Circuits, by Adrian Ciotinga, Yeming Dai, and YooJung Choi.", kind: "publication", scope: "Workshop paper: published at the UAI 2026 Workshop on Tractable Probabilistic Modeling. Full paper: under review at AISTATS 2027. arXiv:2607.07671.", href: "https://arxiv.org/abs/2607.07671" },
     ],
     limitations: [],
     links: [{ label: "Read PeTeR", href: "https://arxiv.org/abs/2607.07671", kind: "paper" }],

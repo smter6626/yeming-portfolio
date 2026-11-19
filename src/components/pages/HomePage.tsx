@@ -48,7 +48,10 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </div>
         <Link className={styles.publication} href={projectLink("research")}>
           <span className={styles.publicationMark}>PeTeR</span>
-          <span>{zh ? "共同作者 / UAI 2026 可处理概率建模研讨会" : "Co-author / UAI 2026 Workshop on Tractable Probabilistic Modeling"}</span>
+          <span className={styles.publicationDetails}>
+            <span>{zh ? "UAI 2026 可处理概率建模研讨会：已发表" : "UAI 2026 Workshop on Tractable Probabilistic Modeling: published"}</span>
+            <span>{zh ? "AISTATS 2027 完整论文：审稿中" : "AISTATS 2027 full paper: under review"}</span>
+          </span>
           <span aria-hidden="true">-&gt;</span>
         </Link>
         <div className="hero-actions">

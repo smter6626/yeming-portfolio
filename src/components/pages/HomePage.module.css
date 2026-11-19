@@ -8,7 +8,9 @@
 .period { color: var(--muted); font-size: 13px; }
 .publication { display: flex; align-items: baseline; gap: 12px; margin-top: 18px; padding-block: 14px; border-block: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.7; text-decoration: none; }
 .publication:hover { color: var(--text); }
-.publicationMark { color: var(--research); font-weight: 600; font-size: 16px; }
+.publicationMark { color: var(--research); font-weight: 600; font-size: 16px; flex-shrink: 0; }
+.publicationDetails { min-width: 0; }
+.publicationDetails > span { display: block; }
 .publication > span:last-child { color: var(--research); margin-left: auto; flex-shrink: 0; white-space: nowrap; }
 .strengths { border-top: 1px solid var(--line); }
 .strength { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
