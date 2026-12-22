@@ -38,7 +38,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
   return <main id="main" className="container">
     <section className={styles.intro} aria-labelledby="intro-title">
       <div>
-        <p className="eyebrow">{zh ? "Yeming Dai / 计算机科学本科生" : "Yeming Dai / Computer science undergraduate"}</p>
+        <p className="eyebrow">{zh ? "Yeming Dai / 计算机科学" : "Yeming Dai / Computer science"}</p>
         <h1 id="intro-title" className={styles.title}>{zh ? <>研究 AI 可靠性，<br /><em>构建可用的系统。</em></> : <>Researching reliability.<br /><em>Building useful systems.</em></>}</h1>
         <p className={styles.description}>{zh ? "我研究概率模型的稳健性，设计 LLM 智能体的审查与协作流程，并将方法用于软件与实验工作。" : "I study probabilistic-model robustness and design review workflows for LLM agents, applying the methods to software and experiment work."}</p>
         <div className={styles.academic}>
