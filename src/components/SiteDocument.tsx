@@ -8,7 +8,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, them
 export function siteMetadata(locale: Locale): Metadata {
   return {
     title: { default: locale === "zh" ? "Yeming Dai | 科研与软件" : "Yeming Dai | Research & Software", template: "%s | Yeming Dai" },
-    description: locale === "zh" ? "概率机器学习研究、AI 编程流程和本地桌面软件。了解 Yeming Dai 的项目、技术实现与研究成果。" : "Probabilistic machine learning, AI coding workflows, and local desktop software. Explore Yeming Dai's projects, implementation, and research.",
+    description: locale === "zh" ? "概率机器学习研究、Agent Harness 和本地桌面软件。了解 Yeming Dai 的项目、技术实现与研究成果。" : "Probabilistic machine learning, agent harnesses, and local desktop software. Explore Yeming Dai's projects, implementation, and research.",
     icons: { icon: sitePath("/favicon.svg") },
   };
 }

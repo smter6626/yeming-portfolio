@@ -9,15 +9,15 @@ import styles from "./Atlas.module.css";
 const labels = {
   en: {
     title: "Explore all five works",
-    description: "Explore research, AI workflows, and desktop software. The transcriber was a setting for the method to develop; the method later informed a coding workflow used on that project.",
+    description: "Explore research, AI workflows, and desktop software. The transcriber was a setting for the method to develop; the method later informed an agent harness used on that project.",
     select: "Project links", preview: "Open project.", selected: "Preview", explore: "Read",
-    relation: "Method / Coding workflow / Transcriber", hint: "Open a project",
+    relation: "Method / Agent harness / Transcriber", hint: "Open a project",
   },
   zh: {
     title: "探索全部五个项目",
-    description: "探索科研、AI 工作流与桌面软件。课堂转写器是方法演化的实践项目，方法后来又用于编程流程，并在转写器开发中应用。",
+    description: "探索科研、AI 工作流与桌面软件。课堂转写器是方法演化的实践项目，方法后来落实为 Agent Harness，并在转写器开发中应用。",
     select: "项目链接", preview: "打开项目。", selected: "预览中", explore: "阅读",
-    relation: "方法 / 编程流程 / 转写实践", hint: "点击项目即可进入",
+    relation: "方法 / Agent Harness / 转写实践", hint: "点击项目即可进入",
   },
 };
 

@@ -17,11 +17,11 @@ export default function HomePage({ locale }: { locale: Locale }) {
   const strengths = zh ? [
     { title: "机器学习研究", body: "概率模型稳健性与分布变化。", link: "阅读研究经历", id: "research" },
     { title: "工作流设计", body: "LLM 协作、上下文交接与独立审查。", link: "了解方法如何形成", id: "governance" },
-    { title: "工程实践", body: "可恢复的执行、桌面工具与发布检查。", link: "查看编程系统", id: "1pcloop" },
+    { title: "工程实践", body: "可恢复的执行、桌面工具与发布检查。", link: "查看 Agent Harness", id: "1pcloop" },
   ] : [
     { title: "Machine learning research", body: "Probabilistic circuits and distribution shift.", link: "Explore the research", id: "research" },
     { title: "Workflow design", body: "LLM collaboration, context handoff, and independent review.", link: "How the method developed", id: "governance" },
-    { title: "Engineering practice", body: "Recoverable execution, local tools, and release checks.", link: "Explore the coding system", id: "1pcloop" },
+    { title: "Engineering practice", body: "Recoverable execution, local tools, and release checks.", link: "Explore the agent harness", id: "1pcloop" },
   ];
   const evolution = zh ? [
     { title: "单份计划的局限", body: "反复中断与恢复，使原有计划和约束容易被遗忘；历史、当前状态与不确定的未来步骤又混在一起。" },
@@ -75,7 +75,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
       </li>)}</ol>
       <div className={styles.storyLinks}>
         <Link href={projectLink("governance", "approach")}>{zh ? "审查方法如何演化" : "How the review method evolved"} <span aria-hidden="true">-&gt;</span></Link>
-        <Link href={projectLink("1pcloop", "practice")}>{zh ? "编程流程的实际运行" : "The coding workflow in practice"} <span aria-hidden="true">-&gt;</span></Link>
+        <Link href={projectLink("1pcloop", "practice")}>{zh ? "Agent Harness 的实际运行" : "The agent harness in practice"} <span aria-hidden="true">-&gt;</span></Link>
       </div>
       <aside className={styles.releaseCase} aria-label={zh ? "工程实践案例" : "Engineering case"}>
         <p className="eyebrow">{zh ? "同一方法的发布实践 / AudioShifter" : "Release engineering with the method / AudioShifter"}</p>
